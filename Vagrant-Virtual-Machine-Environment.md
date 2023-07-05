@@ -6,7 +6,7 @@ To setup a virtual machine, create & navigate to a new project directory, and ru
 $ vagrant init uvdesk/uvdesk --box-version 1.1
 ```
 
-This command will create a Vagrantfile that we can then use to setup & configure out virtual machine. Before proceeding further with creating our virtual machine, we will go ahead and define the local IP in our network that will be used to access the environment within the Vagrantfile. 
+This command will create a Vagrantfile that we can then use to setup and configure our virtual machine. Before proceeding further with creating our virtual machine, we will go ahead and define the local IP in our network that will be used to access the environment within the Vagrantfile. 
 
 ```bash
 config.vm.network "public_network", ip: "xxx.xxx.xx.xx"
