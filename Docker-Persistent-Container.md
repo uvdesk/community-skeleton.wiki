@@ -128,7 +128,7 @@ For **Exit mysql terminal** & back to container shell terminal using the below c
 ![image](https://github.com/uvdesk/community-skeleton/assets/63539748/40e0bbd7-5a47-414e-b3cd-a2c7784d8c2f)
 
 
-### After manage your mysql DB details then now setup your project again now add the same mysql DB details you have created.
+**After manage your mysql DB details then now setup your project again now add the same mysql DB details you have created.**
 
 _http://localhost:4003/_
 
