@@ -81,7 +81,7 @@ Now setup your docker project using the port number like this:
 
 _http://localhost:4003/_
 
-Note: At this moment here shows an error while you will setup of mysql setup, so you will be first create mysql database credentials on your created container.
+>> **Note: At this moment here shows an error while you will setup of mysql setup, so you will be first create mysql database credentials on your created container.**
 
 ![image](https://github.com/uvdesk/community-skeleton/assets/63539748/50b10367-baa9-4e6a-be26-e7561dca6286)
 
@@ -94,7 +94,10 @@ Follow the  below command:
 
 ![image](https://github.com/uvdesk/community-skeleton/assets/63539748/8ebb8fae-dd67-4803-84ed-28f40634738b)
 
-After that you will be **access your mysql terminal** in your created container using the below command:
+
+### Configure mysql credentials in created container
+
+After access your docker container now access your mysql terminal using the below command:
 
 `$ mysql`
 
@@ -102,7 +105,6 @@ or
 
 `$ mysql -u root`
 
-### Configure mysql credentials in created container
 
 After access mysql terminal now you will be configure mysql credentials and use containerized database. 
 
@@ -126,7 +128,11 @@ For **Exit mysql terminal** & back to container shell terminal using the below c
 ![image](https://github.com/uvdesk/community-skeleton/assets/63539748/40e0bbd7-5a47-414e-b3cd-a2c7784d8c2f)
 
 
-Now Setup your project again now add the same **mysql DB details** you have created, after setup you will be shows your helpdesk
+### After manage your mysql DB details then now setup your project again now add the same mysql DB details you have created.
+
+_http://localhost:4003/_
+
+After setup you will be shows your helpdesk url with admin and customer/front-end panel.
 
 **Admin Panel:**
 
@@ -137,14 +143,27 @@ http://localhost:4003/en/member/login
 http://localhost:4003/en/
 
 
+>> **Note: If any reason your container is stop then you need to restart again your container and also restart your mysql service inner your docker container using the below commands.**
+
+> For docker container restart:
+
+`$ docker restart <Container-name/continer-id>`
+
+> For docker container access:
+
+`$ docker exec -it <your-container-name> /bin/bash`
+
+> For Restart mysql service:  [Access your docker container now run this command for restart mysql service]
+
+`$ service mysql restart`
 
 
 
+### **Additional Notes for docker and mysql commands:**
 
-**Additional Notes for docker and mysql commands:**
 > After create mysql credentials access for mysql:
 
-`$ mysql -u root -p`   [Then enter your password]
+`$ mysql -u root -p`   [Then enter add your created password]
 
 > For Restart mysql service:
 
@@ -161,3 +180,52 @@ http://localhost:4003/en/
 > For check apache status:
 
 `$ service apache2 status`
+
+> For shows List of running containers:		
+
+`$ docker ps`
+
+> For shows List of all created containers: 	
+
+`$ docker ps -a`
+
+> For Remove created container:
+
+`$ docker rm <container id or container name>`
+
+> For container restart [If container is not running]:	
+
+`$ docker restart <container name or container id>`
+
+> For docker stop:
+
+`$ docker stop <container id or name>`
+
+> For stop and remove the container in one command:
+
+`$ docker rm -f <my_container-name or id>`
+
+> For Removes all stopped containers:
+
+`$ docker container prune`
+
+> For create a new docker image:
+
+`$ docker build -t <image-name> .`
+
+> For shows list of all docker created images:
+
+`$ docker images`
+
+> For Remove docker image:
+
+`$ docker rmi <image name or image id>`
+
+> For mysql process kill:
+
+`pgrep mysql`
+
+> For Remove all unused volumes:			[All unmounted volumes can be removed by]
+
+`$ docker volume prune`
+
