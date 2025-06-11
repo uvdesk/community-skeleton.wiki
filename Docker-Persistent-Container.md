@@ -46,6 +46,9 @@ For check your docker images list then run the below command:
 
 Create container with mounted volumes:
 
+**_Use any available port on your system (e.g., 82 for web, 3306 for MySQL). Below are multiple ways to run the container depending on your needs._**
+
+
     docker run -dit -p 82:80 -p 3306:3306 \
     -v uvdesk_app:/var/www/uvdesk \
     -v uvdesk_db:/var/lib/mysql \
@@ -81,7 +84,7 @@ Now setup your docker project using the port number like this:
 
 _http://localhost:4003/_
 
->> **Note: At this moment here shows an error while you will setup of mysql setup, so you will be first create mysql database credentials on your created container.**
+> **Note: At this moment here shows an error while you will setup of mysql setup, so you will be first create mysql database credentials on your created container.**
 
 ![image](https://github.com/uvdesk/community-skeleton/assets/63539748/50b10367-baa9-4e6a-be26-e7561dca6286)
 
@@ -143,7 +146,7 @@ http://localhost:4003/en/member/login
 http://localhost:4003/en/
 
 
->> **Note: If any reason your container is stop then you need to restart again your container and also restart your mysql service inner your docker container using the below commands.**
+> **Note: If any reason your container is stop then you need to restart again your container and also restart your mysql service inner your docker container using the below commands.**
 
 > For docker container restart:
 
