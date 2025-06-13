@@ -12,7 +12,7 @@ If you don't wish to use composer, you can just download the [zip](https://cdn.u
 
 Now you can dockerize your helpdesk project to easily deploy your setup from within a docker container.
 
-To build an image, simply switch to your project's directory and run the following command:
+To build an image, simply switch to your project's root directory and run the following command:
 
 **$ docker build -t {IMAGE_NAME} .**
 
